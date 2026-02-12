@@ -1,0 +1,13 @@
+target/
+*.class
+*.jar
+*.war
+.idea/
+*.iml
+.git/
+.gitignore
+.env
+*.md
+.vscode/
+logs/
+*.log

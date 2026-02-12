@@ -1,0 +1,11 @@
+export interface User {
+  id: number;
+  username: string;
+  email: string;
+  fullName?: string;
+  role: string;
+  subscriptionType: string;
+  balance: number;
+  totalExamsTaken: number;
+  createdAt: string;
+}

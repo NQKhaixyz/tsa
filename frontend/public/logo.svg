@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 40">
+  <defs>
+    <linearGradient id="g" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#4F46E5"/>
+      <stop offset="100%" style="stop-color:#7C3AED"/>
+    </linearGradient>
+  </defs>
+  <rect x="2" y="4" width="32" height="32" rx="8" fill="url(#g)"/>
+  <text x="18" y="27" font-family="Arial,sans-serif" font-size="18" font-weight="bold" fill="white" text-anchor="middle">T</text>
+  <text x="42" y="28" font-family="Arial,sans-serif" font-size="22" font-weight="bold" fill="#1F2937">TSA</text>
+  <text x="78" y="28" font-family="Arial,sans-serif" font-size="22" fill="#6B7280">Master</text>
+</svg>
